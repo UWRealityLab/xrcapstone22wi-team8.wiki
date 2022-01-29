@@ -1,6 +1,6 @@
 In Firebase Storage (for saving the actual binary files):
 
-```
+```yaml
 root
   - room name (e.g. test)
     - Filename (e.g. hello.png)
@@ -8,7 +8,7 @@ root
 
 In Firebase Firestore (the database for indexing and saving plain text):
 
-```
+```yaml
 root
   - room name (e.g. test)
     # For files
