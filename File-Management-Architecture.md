@@ -1,4 +1,4 @@
-In Firebase Storage (for saving files):
+In Firebase Storage (for saving the actual binary files):
 
 ```
 root
@@ -6,7 +6,7 @@ root
     - Filename (e.g. hello.png)
 ```
 
-In Firebase Firestore (the database):
+In Firebase Firestore (the database for indexing and saving plain text):
 
 ```
 root
@@ -21,3 +21,7 @@ root
       - content: String (e.g. "Hello World")
       # there's no ref because the file is never uploaded
 ```
+
+## Security
+
+All files are readable and writable by everyone since we don't have private rooms, only public lobbies.
